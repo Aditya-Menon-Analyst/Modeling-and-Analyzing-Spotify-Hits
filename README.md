@@ -1,1 +1,1 @@
-# Modeling-and-Analyzing-Spotify-Hits
+Uncovered key audio traits and predicted song popularity with 80% accuracy using machine learning, empowering artists and marketers to create music that better connects with audiences and cultural trends.
